@@ -1,0 +1,5 @@
+# Publish only the portfolio write-up and this file.
+# This also keeps Unity imports, caches, builds, IDE files, and local credentials out of Git.
+/*
+!/.gitignore
+!/README.md
